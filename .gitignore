@@ -1,0 +1,16 @@
+# Ignore output and data folders
+wyniki/
+combined_predictions/
+forest_template_analysis/
+predictions/
+segmentation_test/
+old maps/
+*.png
+*.jpg
+*.jpeg
+
+# Ignore system files
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db 

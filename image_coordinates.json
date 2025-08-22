@@ -1,0 +1,650 @@
+[
+  {
+    "id": "32853",
+    "name": "BABCZYNA DOLINA",
+    "filename": "32853_BABCZYNA_DOLINA.png",
+    "filepath": "./32853_BABCZYNA_DOLINA.png",
+    "coordinates": {
+      "latitude": 50.05441,
+      "longitude": 18.884242,
+      "latitude_decimal": 50.05441,
+      "longitude_decimal": 18.884242
+    },
+    "location_info": {
+      "rodzaj": "",
+      "województwo": "",
+      "powiat": "",
+      "gmina": ""
+    },
+    "map_info": {
+      "bbox": [
+        2100184.2031643237,
+        6453704.031148391,
+        2104184.2031643237,
+        6457704.031148391
+      ],
+      "bbox_epsg3857": [
+        2100184.2031643237,
+        6453704.031148391,
+        2104184.2031643237,
+        6457704.031148391
+      ],
+      "image_size": "720x720",
+      "scale": "1:25,000",
+      "wms_layer": "topp:m25k_3857"
+    },
+    "download_timestamp": "2025-08-06 18:11:01"
+  },
+  {
+    "id": "33098",
+    "name": "BALASóWKA",
+    "filename": "33098_BALASoWKA.png",
+    "filepath": "./33098_BALASoWKA.png",
+    "coordinates": {
+      "latitude": 49.776842,
+      "longitude": 18.769511,
+      "latitude_decimal": 49.776842,
+      "longitude_decimal": 18.769511
+    },
+    "location_info": {
+      "rodzaj": "",
+      "województwo": "",
+      "powiat": "",
+      "gmina": ""
+    },
+    "map_info": {
+      "bbox": [
+        2087412.4066678989,
+        6405718.125699201,
+        2091412.4066678989,
+        6409718.125699201
+      ],
+      "bbox_epsg3857": [
+        2087412.4066678989,
+        6405718.125699201,
+        2091412.4066678989,
+        6409718.125699201
+      ],
+      "image_size": "720x720",
+      "scale": "1:25,000",
+      "wms_layer": "topp:m25k_3857"
+    },
+    "download_timestamp": "2025-08-06 18:11:18"
+  },
+  {
+    "id": "33338",
+    "name": "BAłANTARNIA",
+    "filename": "33338_BAANTARNIA.png",
+    "filepath": "./33338_BAANTARNIA.png",
+    "coordinates": {
+      "latitude": 50.202779,
+      "longitude": 18.623463,
+      "latitude_decimal": 50.202779,
+      "longitude_decimal": 18.623463
+    },
+    "location_info": {
+      "rodzaj": "",
+      "województwo": "",
+      "powiat": "",
+      "gmina": ""
+    },
+    "map_info": {
+      "bbox": [
+        2071154.4176787857,
+        6479467.933380096,
+        2075154.4176787857,
+        6483467.933380096
+      ],
+      "bbox_epsg3857": [
+        2071154.4176787857,
+        6479467.933380096,
+        2075154.4176787857,
+        6483467.933380096
+      ],
+      "image_size": "720x720",
+      "scale": "1:25,000",
+      "wms_layer": "topp:m25k_3857"
+    },
+    "download_timestamp": "2025-08-06 18:11:33"
+  },
+  {
+    "id": "34050",
+    "name": "BłOTNICA",
+    "filename": "34050_BOTNICA.png",
+    "filepath": "./34050_BOTNICA.png",
+    "coordinates": {
+      "latitude": 50.258654,
+      "longitude": 18.432296,
+      "latitude_decimal": 50.258654,
+      "longitude_decimal": 18.432296
+    },
+    "location_info": {
+      "rodzaj": "",
+      "województwo": "",
+      "powiat": "",
+      "gmina": ""
+    },
+    "map_info": {
+      "bbox": [
+        2049873.8045852704,
+        6489191.240556225,
+        2053873.8045852704,
+        6493191.240556225
+      ],
+      "bbox_epsg3857": [
+        2049873.8045852704,
+        6489191.240556225,
+        2053873.8045852704,
+        6493191.240556225
+      ],
+      "image_size": "720x720",
+      "scale": "1:25,000",
+      "wms_layer": "topp:m25k_3857"
+    },
+    "download_timestamp": "2025-08-06 18:11:50"
+  },
+  {
+    "id": "34380",
+    "name": "BOREK",
+    "filename": "34380_BOREK.png",
+    "filepath": "./34380_BOREK.png",
+    "coordinates": {
+      "latitude": 49.819948,
+      "longitude": 18.817309,
+      "latitude_decimal": 49.819948,
+      "longitude_decimal": 18.817309
+    },
+    "location_info": {
+      "rodzaj": "",
+      "województwo": "",
+      "powiat": "",
+      "gmina": ""
+    },
+    "map_info": {
+      "bbox": [
+        2092733.255688095,
+        6413152.198349179,
+        2096733.255688095,
+        6417152.198349179
+      ],
+      "bbox_epsg3857": [
+        2092733.255688095,
+        6413152.198349179,
+        2096733.255688095,
+        6417152.198349179
+      ],
+      "image_size": "720x720",
+      "scale": "1:25,000",
+      "wms_layer": "topp:m25k_3857"
+    },
+    "download_timestamp": "2025-08-06 18:12:06"
+  },
+  {
+    "id": "34620",
+    "name": "BORYNIAK",
+    "filename": "34620_BORYNIAK.png",
+    "filepath": "./34620_BORYNIAK.png",
+    "coordinates": {
+      "latitude": 50.017619,
+      "longitude": 18.652784,
+      "latitude_decimal": 50.017619,
+      "longitude_decimal": 18.652784
+    },
+    "location_info": {
+      "rodzaj": "",
+      "województwo": "",
+      "powiat": "",
+      "gmina": ""
+    },
+    "map_info": {
+      "bbox": [
+        2074418.4164678808,
+        6447327.699845359,
+        2078418.4164678808,
+        6451327.699845359
+      ],
+      "bbox_epsg3857": [
+        2074418.4164678808,
+        6447327.699845359,
+        2078418.4164678808,
+        6451327.699845359
+      ],
+      "image_size": "720x720",
+      "scale": "1:25,000",
+      "wms_layer": "topp:m25k_3857"
+    },
+    "download_timestamp": "2025-08-06 18:12:30"
+  },
+  {
+    "id": "35331",
+    "name": "BUCZEK",
+    "filename": "35331_BUCZEK.png",
+    "filepath": "./35331_BUCZEK.png",
+    "coordinates": {
+      "latitude": 51.056281,
+      "longitude": 18.274529,
+      "latitude_decimal": 51.056281,
+      "longitude_decimal": 18.274529
+    },
+    "location_info": {
+      "rodzaj": "",
+      "województwo": "",
+      "powiat": "",
+      "gmina": ""
+    },
+    "map_info": {
+      "bbox": [
+        2032311.2624837325,
+        6629255.223688679,
+        2036311.2624837325,
+        6633255.223688679
+      ],
+      "bbox_epsg3857": [
+        2032311.2624837325,
+        6629255.223688679,
+        2036311.2624837325,
+        6633255.223688679
+      ],
+      "image_size": "720x720",
+      "scale": "1:25,000",
+      "wms_layer": "topp:m25k_3857"
+    },
+    "download_timestamp": "2025-08-06 18:12:46"
+  },
+  {
+    "id": "35355",
+    "name": "BUCZYNA",
+    "filename": "35355_BUCZYNA.png",
+    "filepath": "./35355_BUCZYNA.png",
+    "coordinates": {
+      "latitude": 49.800596,
+      "longitude": 18.767519,
+      "latitude_decimal": 49.800596,
+      "longitude_decimal": 18.767519
+    },
+    "location_info": {
+      "rodzaj": "",
+      "województwo": "",
+      "powiat": "",
+      "gmina": ""
+    },
+    "map_info": {
+      "bbox": [
+        2087190.6582422694,
+        6409813.928434469,
+        2091190.6582422694,
+        6413813.928434469
+      ],
+      "bbox_epsg3857": [
+        2087190.6582422694,
+        6409813.928434469,
+        2091190.6582422694,
+        6413813.928434469
+      ],
+      "image_size": "720x720",
+      "scale": "1:25,000",
+      "wms_layer": "topp:m25k_3857"
+    },
+    "download_timestamp": "2025-08-06 18:13:03"
+  },
+  {
+    "id": "35552",
+    "name": "BUKOWINA",
+    "filename": "35552_BUKOWINA.png",
+    "filepath": "./35552_BUKOWINA.png",
+    "coordinates": {
+      "latitude": 51.300658,
+      "longitude": 17.073677,
+      "latitude_decimal": 51.300658,
+      "longitude_decimal": 17.073677
+    },
+    "location_info": {
+      "rodzaj": "",
+      "województwo": "",
+      "powiat": "",
+      "gmina": ""
+    },
+    "map_info": {
+      "bbox": [
+        1898633.0293442565,
+        6672649.950059392,
+        1902633.0293442565,
+        6676649.950059392
+      ],
+      "bbox_epsg3857": [
+        1898633.0293442565,
+        6672649.950059392,
+        1902633.0293442565,
+        6676649.950059392
+      ],
+      "image_size": "720x720",
+      "scale": "1:25,000",
+      "wms_layer": "topp:m25k_3857"
+    },
+    "download_timestamp": "2025-08-06 18:13:18"
+  },
+  {
+    "id": "35588",
+    "name": "BUKOWY",
+    "filename": "35588_BUKOWY.png",
+    "filepath": "./35588_BUKOWY.png",
+    "coordinates": {
+      "latitude": 49.721854,
+      "longitude": 18.716421,
+      "latitude_decimal": 49.721854,
+      "longitude_decimal": 18.716421
+    },
+    "location_info": {
+      "rodzaj": "",
+      "województwo": "",
+      "powiat": "",
+      "gmina": ""
+    },
+    "map_info": {
+      "bbox": [
+        2081502.4549025062,
+        6396244.472094533,
+        2085502.4549025062,
+        6400244.472094533
+      ],
+      "bbox_epsg3857": [
+        2081502.4549025062,
+        6396244.472094533,
+        2085502.4549025062,
+        6400244.472094533
+      ],
+      "image_size": "720x720",
+      "scale": "1:25,000",
+      "wms_layer": "topp:m25k_3857"
+    },
+    "download_timestamp": "2025-08-06 18:13:36"
+  },
+  {
+    "id": "35669",
+    "name": "BYCIłSKI LAS",
+    "filename": "35669_BYCISKI_LAS.png",
+    "filepath": "./35669_BYCISKI_LAS.png",
+    "coordinates": {
+      "latitude": 50.410367,
+      "longitude": 18.526027,
+      "latitude_decimal": 50.410367,
+      "longitude_decimal": 18.526027
+    },
+    "location_info": {
+      "rodzaj": "",
+      "województwo": "",
+      "powiat": "",
+      "gmina": ""
+    },
+    "map_info": {
+      "bbox": [
+        2060307.891775362,
+        6515649.833797191,
+        2064307.891775362,
+        6519649.833797191
+      ],
+      "bbox_epsg3857": [
+        2060307.891775362,
+        6515649.833797191,
+        2064307.891775362,
+        6519649.833797191
+      ],
+      "image_size": "720x720",
+      "scale": "1:25,000",
+      "wms_layer": "topp:m25k_3857"
+    },
+    "download_timestamp": "2025-08-06 18:13:51"
+  },
+  {
+    "id": "35833",
+    "name": "CEGIELSKI",
+    "filename": "35833_CEGIELSKI.png",
+    "filepath": "./35833_CEGIELSKI.png",
+    "coordinates": {
+      "latitude": 50.544893,
+      "longitude": 18.232694,
+      "latitude_decimal": 50.544893,
+      "longitude_decimal": 18.232694
+    },
+    "location_info": {
+      "rodzaj": "",
+      "województwo": "",
+      "powiat": "",
+      "gmina": ""
+    },
+    "map_info": {
+      "bbox": [
+        2027654.211587044,
+        6539181.988493812,
+        2031654.211587044,
+        6543181.988493812
+      ],
+      "bbox_epsg3857": [
+        2027654.211587044,
+        6539181.988493812,
+        2031654.211587044,
+        6543181.988493812
+      ],
+      "image_size": "720x720",
+      "scale": "1:25,000",
+      "wms_layer": "topp:m25k_3857"
+    },
+    "download_timestamp": "2025-08-06 18:14:08"
+  },
+  {
+    "id": "35842",
+    "name": "CENDROWE GAJE",
+    "filename": "35842_CENDROWE_GAJE.png",
+    "filepath": "./35842_CENDROWE_GAJE.png",
+    "coordinates": {
+      "latitude": 49.808462,
+      "longitude": 18.912924,
+      "latitude_decimal": 49.808462,
+      "longitude_decimal": 18.912924
+    },
+    "location_info": {
+      "rodzaj": "",
+      "województwo": "",
+      "powiat": "",
+      "gmina": ""
+    },
+    "map_info": {
+      "bbox": [
+        2103377.068798812,
+        6411170.672725979,
+        2107377.068798812,
+        6415170.672725979
+      ],
+      "bbox_epsg3857": [
+        2103377.068798812,
+        6411170.672725979,
+        2107377.068798812,
+        6415170.672725979
+      ],
+      "image_size": "720x720",
+      "scale": "1:25,000",
+      "wms_layer": "topp:m25k_3857"
+    },
+    "download_timestamp": "2025-08-06 18:14:25"
+  },
+  {
+    "id": "35847",
+    "name": "CENTAWSKI LAS",
+    "filename": "35847_CENTAWSKI_LAS.png",
+    "filepath": "./35847_CENTAWSKI_LAS.png",
+    "coordinates": {
+      "latitude": 50.500352,
+      "longitude": 18.381792,
+      "latitude_decimal": 50.500352,
+      "longitude_decimal": 18.381792
+    },
+    "location_info": {
+      "rodzaj": "",
+      "województwo": "",
+      "powiat": "",
+      "gmina": ""
+    },
+    "map_info": {
+      "bbox": [
+        2044251.7250230291,
+        6531383.170368939,
+        2048251.7250230291,
+        6535383.170368939
+      ],
+      "bbox_epsg3857": [
+        2044251.7250230291,
+        6531383.170368939,
+        2048251.7250230291,
+        6535383.170368939
+      ],
+      "image_size": "720x720",
+      "scale": "1:25,000",
+      "wms_layer": "topp:m25k_3857"
+    },
+    "download_timestamp": "2025-08-06 18:14:42"
+  },
+  {
+    "id": "35914",
+    "name": "CHECHłOWSKI LAS",
+    "filename": "35914_CHECHOWSKI_LAS.png",
+    "filepath": "./35914_CHECHOWSKI_LAS.png",
+    "coordinates": {
+      "latitude": 50.422805,
+      "longitude": 18.376133,
+      "latitude_decimal": 50.422805,
+      "longitude_decimal": 18.376133
+    },
+    "location_info": {
+      "rodzaj": "",
+      "województwo": "",
+      "powiat": "",
+      "gmina": ""
+    },
+    "map_info": {
+      "bbox": [
+        2043621.7680247177,
+        6517822.761997967,
+        2047621.7680247177,
+        6521822.761997967
+      ],
+      "bbox_epsg3857": [
+        2043621.7680247177,
+        6517822.761997967,
+        2047621.7680247177,
+        6521822.761997967
+      ],
+      "image_size": "720x720",
+      "scale": "1:25,000",
+      "wms_layer": "topp:m25k_3857"
+    },
+    "download_timestamp": "2025-08-06 18:14:59"
+  },
+  {
+    "id": "35979",
+    "name": "CHłOPSKI LAS",
+    "filename": "35979_CHOPSKI_LAS.png",
+    "filepath": "./35979_CHOPSKI_LAS.png",
+    "coordinates": {
+      "latitude": 51.383799,
+      "longitude": 16.273819,
+      "latitude_decimal": 51.383799,
+      "longitude_decimal": 16.273819
+    },
+    "location_info": {
+      "rodzaj": "",
+      "województwo": "",
+      "powiat": "",
+      "gmina": ""
+    },
+    "map_info": {
+      "bbox": [
+        1809593.2440897247,
+        6687466.184715554,
+        1813593.2440897247,
+        6691466.184715554
+      ],
+      "bbox_epsg3857": [
+        1809593.2440897247,
+        6687466.184715554,
+        1813593.2440897247,
+        6691466.184715554
+      ],
+      "image_size": "720x720",
+      "scale": "1:25,000",
+      "wms_layer": "topp:m25k_3857"
+    },
+    "download_timestamp": "2025-08-06 18:15:16"
+  },
+  {
+    "id": "35981",
+    "name": "CHłOPSKIE",
+    "filename": "35981_CHOPSKIE.png",
+    "filepath": "./35981_CHOPSKIE.png",
+    "coordinates": {
+      "latitude": 50.576067,
+      "longitude": 18.102593,
+      "latitude_decimal": 50.576067,
+      "longitude_decimal": 18.102593
+    },
+    "location_info": {
+      "rodzaj": "",
+      "województwo": "",
+      "powiat": "",
+      "gmina": ""
+    },
+    "map_info": {
+      "bbox": [
+        2013171.4345173645,
+        6544644.721279037,
+        2017171.4345173645,
+        6548644.721279037
+      ],
+      "bbox_epsg3857": [
+        2013171.4345173645,
+        6544644.721279037,
+        2017171.4345173645,
+        6548644.721279037
+      ],
+      "image_size": "720x720",
+      "scale": "1:25,000",
+      "wms_layer": "topp:m25k_3857"
+    },
+    "download_timestamp": "2025-08-06 18:15:34"
+  },
+  {
+    "id": "36057",
+    "name": "CHOCHółKA",
+    "filename": "36057_CHOCHoKA.png",
+    "filepath": "./36057_CHOCHoKA.png",
+    "coordinates": {
+      "latitude": 50.546747,
+      "longitude": 18.368967,
+      "latitude_decimal": 50.546747,
+      "longitude_decimal": 18.368967
+    },
+    "location_info": {
+      "rodzaj": "",
+      "województwo": "",
+      "powiat": "",
+      "gmina": ""
+    },
+    "map_info": {
+      "bbox": [
+        2042824.0525538044,
+        6539506.770589094,
+        2046824.0525538044,
+        6543506.770589094
+      ],
+      "bbox_epsg3857": [
+        2042824.0525538044,
+        6539506.770589094,
+        2046824.0525538044,
+        6543506.770589094
+      ],
+      "image_size": "720x720",
+      "scale": "1:25,000",
+      "wms_layer": "topp:m25k_3857"
+    },
+    "download_timestamp": "2025-08-10 13:33:54"
+  }
+]
